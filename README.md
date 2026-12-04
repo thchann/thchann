@@ -1,5 +1,3 @@
-<img align="right" width="144" src="https://raw.githubusercontent.com/thchann/portfolio-application/main/frontend/react-portfolio/src/assets/images/profile.jpg" alt="Theodore Chan">
-
 # Hi, I'm Theodore Chan
 
 I study computer science at Trinity University and graduate in May 2027. I build backend APIs and full-stack products, and I research how computer vision can make sense of classroom video.
